@@ -1,0 +1,8 @@
+{
+  "password": "Password123!",
+  "attendees": {"asha": 1, "bikash": 2, "chandra": 3, "deepa": 4, "esha": 5},
+  "emails": {"asha": "asha@demo.test", "bikash": "bikash@demo.test", "chandra": "chandra@demo.test", "deepa": "deepa@demo.test", "esha": "esha@demo.test", "organizer": "organizer@demo.test", "admin": "admin@demo.test", "noProfile": "noprofile@demo.test"},
+  "past": {"techSummit": 1, "aiWorkshop": 2, "codeCamp": 3, "acousticNight": 4, "rockFestival": 5},
+  "upcoming": {"devFest": 6, "roboticsExpo": 7, "folkEvening": 8, "trailMarathon": 9},
+  "blocked": {"calledOffGig": 10, "refundedShow": 11}
+}

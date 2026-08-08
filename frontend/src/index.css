@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
+    Roboto, sans-serif;
+
+  /*
+   * Brand — deep teal. Every accent in the app resolves through these tokens,
+   * so changing the hue below (192) re-themes the whole product.
+   *
+   * Lightness is tuned so white text on brand-600 clears WCAG AA (~4.8:1),
+   * which is what the primary button relies on.
+   */
+  --color-brand-50: oklch(0.97 0.02 192);
+  --color-brand-100: oklch(0.94 0.04 192);
+  --color-brand-200: oklch(0.89 0.07 192);
+  --color-brand-300: oklch(0.81 0.1 192);
+  --color-brand-400: oklch(0.71 0.12 192);
+  --color-brand-500: oklch(0.62 0.13 192);
+  --color-brand-600: oklch(0.53 0.115 192);
+  --color-brand-700: oklch(0.45 0.095 192);
+  --color-brand-800: oklch(0.38 0.08 192);
+  --color-brand-900: oklch(0.32 0.065 192);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 font-sans text-slate-900 antialiased;
+  }
+
+  /* Consistent focus ring across every interactive element */
+  :where(a, button, input, select, textarea):focus-visible {
+    @apply outline-brand-600 outline-2 outline-offset-2;
+  }
+}
+
+@layer utilities {
+  /* Hides scrollbars on horizontally scrolling filter rows */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .animate-fade-in-up {
+    animation: fade-in-up 0.25s ease-out both;
+  }
+}
